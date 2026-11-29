@@ -1132,10 +1132,10 @@
         {
           "name": "Floralista",
           "levels": "3 livelli",
-          "abilities": "Cloromanzia (Peonia Stellare), Flordominio, Giardinaggio"
+          "abilities": "Cloromanzia (Peonia Stellare), Flordominio, Giardinaggio Combattivo"
         }
       ],
-      "equipment": "Combattivo Tomo, veste del saggio, 270 zenit.",
+      "equipment": "Tomo, veste del saggio, 270 zenit.",
       "imageBase": "immagini/strega-del-crepuscolo"
     },
     {
