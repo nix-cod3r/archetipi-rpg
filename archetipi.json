@@ -1,0 +1,1335 @@
+{
+  "version": 3,
+  "archetypes": [
+    {
+      "id": "mx1vui2u0zp5bh6",
+      "name": "ACROBATA",
+      "stats": {
+        "Destrezza": "d10",
+        "Intuito": "d8",
+        "Vigore": "d6",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Danzatore",
+          "levels": "3 livelli",
+          "abilities": "Danza (2 LA: Fenice, Uroboro), Danza Guerriera"
+        },
+        {
+          "name": "Furia",
+          "levels": "1 livello",
+          "abilities": "Frenesia"
+        },
+        {
+          "name": "Tiratore",
+          "levels": "1 livello",
+          "abilities": "Colpo di Avvertimento"
+        }
+      ],
+      "equipment": "Shuriken (×2), veste del saggio, 170 zenit.",
+      "imageBase": "immagini/acrobata"
+    },
+    {
+      "id": "mx1xegyzoinvaax",
+      "name": "ACROBATA ELEMENTALE",
+      "stats": {
+        "Destrezza": "d10",
+        "Intuito": "d6",
+        "Vigore": "d8",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Furia",
+          "levels": "1 livello",
+          "abilities": "Spirito Indomabile"
+        },
+        {
+          "name": "Invocatore",
+          "levels": "3 livelli",
+          "abilities": "Increspature, Invocazione (2 LA)"
+        },
+        {
+          "name": "Tiratore",
+          "levels": "1 livello",
+          "abilities": "Raffica"
+        }
+      ],
+      "equipment": "Chakram gigante (arma personalizzata, (DES + VIG), da lancio, distanza, difesa migliorata, potente, precisa), tunica da lotta, 120 zenit.",
+      "imageBase": "immagini/acrobata-elementale"
+    },
+    {
+      "id": "mx1sgjzlrcoq9mf",
+      "name": "ALCHIMISTA",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d10",
+        "Vigore": "d6",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Artefice",
+          "levels": "3 livelli",
+          "abilities": "Formula Segreta, Pioggia di Pozioni, Tecnologie (Alchimia Base)"
+        },
+        {
+          "name": "Viandante",
+          "levels": "2 livelli",
+          "abilities": "Chiacchiere da Taverna, Intraprendente"
+        }
+      ],
+      "equipment": "Pugnale d’acciaio, balestra, abito da viaggio, 170 zenit.",
+      "imageBase": "immagini/alchimista"
+    },
+    {
+      "id": "mx1xa9w8w0vb5t2",
+      "name": "ARTISTA VIAGGIATORE",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d10",
+        "Vigore": "d6",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Simbolista",
+          "levels": "3 livelli",
+          "abilities": "Miraggio, Simboli (2 LA: Crescita, Elementi, Protezione, Ribellione)"
+        },
+        {
+          "name": "Viandante",
+          "levels": "2 livelli",
+          "abilities": "Chiacchiere da Taverna, Intraprendente"
+        }
+      ],
+      "equipment": "Tomo (descitto come un blocco per bozzetti!), veste del saggio, 270 zenit.",
+      "imageBase": "immagini/artista-viaggiatore"
+    },
+    {
+      "id": "mx1xkotlek5bfj1",
+      "name": "CACCIATORE CHIMERICO",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d10",
+        "Vigore": "d8",
+        "Volontà": "d6"
+      },
+      "classes": [
+        {
+          "name": "Mutante",
+          "levels": "3 livelli",
+          "abilities": "Teriomorfosi (3 LA: Arpaktida, Electrophora, Toxicophora)"
+        },
+        {
+          "name": "Tiratore",
+          "levels": "2 livelli",
+          "abilities": "Occhio di Falco, Raffica"
+        }
+      ],
+      "equipment": "Arbalesta difensiva (arma personalizzata,【DES + INT】, arco, distanza, difesa incrementata, potente, precisa), corazza di bronzo, 70 zenit.",
+      "imageBase": "immagini/cacciatore-chimerico"
+    },
+    {
+      "id": "mx1ux6n3cmjz9m6",
+      "name": "CANTASTORIE",
+      "stats": {
+        "Destrezza": "d10",
+        "Intuito": "d8",
+        "Vigore": "d6",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Oratore",
+          "levels": "2 livelli",
+          "abilities": "Alleato Inaspettato, Condanna"
+        },
+        {
+          "name": "Spiritista",
+          "levels": "2 livelli",
+          "abilities": "Magia Spirituale (2 LA: Collera, Risveglio)"
+        },
+        {
+          "name": "Viandante",
+          "levels": "1 livello",
+          "abilities": "Giramondo"
+        }
+      ],
+      "equipment": "Pugnale d’acciaio, camicia di seta, scudo di bronzo, 220 zenit.",
+      "imageBase": "immagini/cantastorie"
+    },
+    {
+      "id": "mx1xlccmuf2q4zw",
+      "name": "CAVALIERE DELL’ASFALTO",
+      "stats": {
+        "Destrezza": "d10",
+        "Intuito": "d8",
+        "Vigore": "d8",
+        "Volontà": "d6"
+      },
+      "classes": [
+        {
+          "name": "Canaglia",
+          "levels": "1 livello",
+          "abilities": "Alta Velocità"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "2 livelli",
+          "abilities": "Maestria con Armi da Mischia, Tempesta di Lame"
+        },
+        {
+          "name": "Pilota",
+          "levels": "2 livelli",
+          "abilities": "Cuore nel Motore, Veicolo Personale (Destriero, Blindatura Flessibile, Interfaccia Rapida, Turbo)"
+        }
+      ],
+      "equipment": "Lancia leggera, abito da viaggio, scudo runico, 120 zenit.",
+      "imageBase": "immagini/cavaliere-dellasfalto"
+    },
+    {
+      "id": "mx1uxogp80m433i",
+      "name": "CAVALIERE NERO",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d6",
+        "Vigore": "d10",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "ntropista",
+          "levels": "1 livello",
+          "abilities": "Magia Entropica (Furto Vitale)"
+        },
+        {
+          "name": "Lama Oscura",
+          "levels": "2 livelli",
+          "abilities": "Fendente Oscuro (2 LA)"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "2 livelli",
+          "abilities": "Maestria con Armi da Mischia, Tempesta di Lame"
+        }
+      ],
+      "equipment": "Spadone, corazza runica, 120 zenit.",
+      "imageBase": "immagini/cavaliere-nero"
+    },
+    {
+      "id": "mx1xexg9bmkosoh",
+      "name": "CUSTODE DELL’ALBERO SACRO",
+      "stats": {
+        "Destrezza": "d6",
+        "Intuito": "d6",
+        "Vigore": "d10",
+        "Volontà": "d10"
+      },
+      "classes": [
+        {
+          "name": "Arcanista",
+          "levels": "3 livelli",
+          "abilities": "Arcanum di Emergenza (2 LA), Vincola ed Evoca (Quercia)"
+        },
+        {
+          "name": "Invocatore",
+          "levels": "2 livelli",
+          "abilities": "Invocazione, Invocazioni Concatenate"
+        }
+      ],
+      "equipment": "Bastone, abito da viaggio, 370 zenit.",
+      "imageBase": "immagini/custode-dellalbero-sacro"
+    },
+    {
+      "id": "mx1xlrnhsmti85k",
+      "name": "CYBERVAMPIRO",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d10",
+        "Vigore": "d6",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Entropista",
+          "levels": "1 livello",
+          "abilities": "Magia Entropica (Furto Vitale)"
+        },
+        {
+          "name": "Mutante",
+          "levels": "3 livelli",
+          "abilities": "Biofagia, Teriomorfosi (Neurophagoida, Pterotheria)"
+        },
+        {
+          "name": "Tiratore",
+          "levels": "1 livello",
+          "abilities": "Raffica"
+        }
+      ],
+      "equipment": "Revolver “Penance” (arma personalizzata,【DES + INT】, da fuoco, distanza, difesa magica incrementata, elementale (luce), precisa), veste del saggio, 70 zenit.",
+      "imageBase": "immagini/cybervampiro"
+    },
+    {
+      "id": "mx1sf40qa6c3phw",
+      "name": "DUELLANTE",
+      "stats": {
+        "Destrezza": "d10",
+        "Intuito": "d8",
+        "Vigore": "d8",
+        "Volontà": "d6"
+      },
+      "classes": [
+        {
+          "name": "Canaglia",
+          "levels": "1 livello",
+          "abilities": "Colpo Basso"
+        },
+        {
+          "name": "Danzatore",
+          "levels": "2 livelli",
+          "abilities": "Danza (2 LA: Kraken, Pavone)"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "2 livelli",
+          "abilities": "Contrattacco, Spezzaossa"
+        }
+      ],
+      "equipment": "Stocco, tunica da lotta, scudo runico, 70 zenit.",
+      "imageBase": "immagini/duellante"
+    },
+    {
+      "id": "mx1xfe6bwjl1izg",
+      "name": "DUELLANTE DEL LOTO",
+      "stats": {
+        "Destrezza": "d10",
+        "Intuito": "d8",
+        "Vigore": "d6",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Elementalista",
+          "levels": "2 livelli",
+          "abilities": "Incantalame, Magia Elementale (Ventus)"
+        },
+        {
+          "name": "Floralista",
+          "levels": "2 livelli",
+          "abilities": "Cloromanzia (Loto Oceanico), Giardinaggio Combattivo"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "1 livello",
+          "abilities": "Contrattacco"
+        }
+      ],
+      "equipment": "Lama della Ninfea (arma personalizzata, (DES + INT), spada, mischia, difesa magica incrementata, elementale (ghiaccio), precisa), veste del saggio, 70 zenit.",
+      "imageBase": "immagini/duellante-del-loto"
+    },
+    {
+      "id": "mx1xb7mksx1ogei",
+      "name": "ESORCISTA",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d8",
+        "Vigore": "d8",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Simbolista",
+          "levels": "2 livelli",
+          "abilities": "Connessione Simbolica, Simbolismo (Verità, Vincolo)"
+        },
+        {
+          "name": "Spiritista",
+          "levels": "1 livello",
+          "abilities": "Arma Spirituale"
+        },
+        {
+          "name": "Tiratore",
+          "levels": "2 livelli",
+          "abilities": "Maestria con Armi a Distanza, Occhio di Falco"
+        }
+      ],
+      "equipment": "Arco corto, veste del saggio, 170 zenit.",
+      "imageBase": "immagini/esorcista"
+    },
+    {
+      "id": "mx1xm7344n98to2",
+      "name": "ESPERIMENTO",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d8",
+        "Vigore": "d10",
+        "Volontà": "d6"
+      },
+      "classes": [
+        {
+          "name": "Chimerista",
+          "levels": "1 livello",
+          "abilities": "Magimimesi"
+        },
+        {
+          "name": "Furia",
+          "levels": "1 livello",
+          "abilities": "Frenesia"
+        },
+        {
+          "name": "Mutante",
+          "levels": "3 livelli",
+          "abilities": "Acromorfosi, Genoclepsi, Teriomorfosi (Dynamotheria)"
+        }
+      ],
+      "equipment": "Veste del saggio, 370 zenit.",
+      "imageBase": "immagini/esperimento"
+    },
+    {
+      "id": "mx1uy0n7nghzvl3",
+      "name": "EVOCATORE",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d8",
+        "Vigore": "d6",
+        "Volontà": "d10"
+      },
+      "classes": [
+        {
+          "name": "Arcanista",
+          "levels": "3 livelli",
+          "abilities": "Rigenerazione Arcana (2 LA), Vincola ed Evoca (Grimorio o Torre)"
+        },
+        {
+          "name": "Spiritista",
+          "levels": "2 livelli",
+          "abilities": "Magia Spirituale (2 LA: Barriera, Pietà)"
+        }
+      ],
+      "equipment": "Bastone, veste del saggio, 270 zenit.",
+      "imageBase": "immagini/evocatore"
+    },
+    {
+      "id": "mx1xbs2qvutaoph",
+      "name": "FORGIARUNE",
+      "stats": {
+        "Destrezza": "d6",
+        "Intuito": "d10",
+        "Vigore": "d8",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Arcanista",
+          "levels": "3 livelli",
+          "abilities": "Arcanismo Rituale, Arcanum d’Emergenza, Vincola ed Evoca (Forgia)"
+        },
+        {
+          "name": "Simbolista",
+          "levels": "2 livelli",
+          "abilities": "Simbolismo (Creazione, Elementi), Tocco Personale"
+        }
+      ],
+      "equipment": "Martello di ferro, abito da viaggio, scudo di bronzo, 170 zenit.",
+      "imageBase": "immagini/forgiarune"
+    },
+    {
+      "id": "mx1xfyx8buovd56",
+      "name": "FURFANTE COMBINAGUAI",
+      "stats": {
+        "Destrezza": "d10",
+        "Intuito": "d8",
+        "Vigore": "d8",
+        "Volontà": "d6"
+      },
+      "classes": [
+        {
+          "name": "Canaglia",
+          "levels": "1 livello",
+          "abilities": "Alta Velocità"
+        },
+        {
+          "name": "Gourmet",
+          "levels": "2 livelli",
+          "abilities": "Cucina, Forchetta e Coltello"
+        },
+        {
+          "name": "Tiratore",
+          "levels": "2 livelli",
+          "abilities": "Colpo di Avvertimento, Raffica"
+        }
+      ],
+      "equipment": "Arco (descritto come una fionda!), abito da viaggio, 270 zenit. Al posto delle normali delizie, questo personaggio crea proiettili da fionda con effetti bizzarri!",
+      "imageBase": "immagini/furfante-combinaguai"
+    },
+    {
+      "id": "mx1uygo3h8h3ruq",
+      "name": "GUARITORE",
+      "stats": {
+        "Destrezza": "d6",
+        "Intuito": "d8",
+        "Vigore": "d8",
+        "Volontà": "d10"
+      },
+      "classes": [
+        {
+          "name": "Oratore",
+          "levels": "2 livelli",
+          "abilities": "Incoraggiamento, Mi Fido di Te"
+        },
+        {
+          "name": "Spiritista",
+          "levels": "3 livelli",
+          "abilities": "Magia Spirituale (3 LA: Guarigione, Lux, Purificazione)"
+        }
+      ],
+      "equipment": "Bastone, veste del saggio, 270 zenit.",
+      "imageBase": "immagini/guaritore"
+    },
+    {
+      "id": "mx1xcb6hcra9he3",
+      "name": "IDOL",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d8",
+        "Vigore": "d6",
+        "Volontà": "d10"
+      },
+      "classes": [
+        {
+          "name": "Cantore",
+          "levels": "3 livelli",
+          "abilities": "Magicanto (3 LA: Fiamma, tono calmo, solenne e vivace)"
+        },
+        {
+          "name": "Oratore",
+          "levels": "2 livelli",
+          "abilities": "Alleato Inaspettato, Mi Fido di Te"
+        }
+      ],
+      "equipment": "Bastone (descritto come un’asta con microfono!), veste del saggio, 270 zenit.",
+      "imageBase": "immagini/idol"
+    },
+    {
+      "id": "mx1uyqzcj4y7chr",
+      "name": "INCANTABELVE",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d6",
+        "Vigore": "d10",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Chimerista",
+          "levels": "3 livelli",
+          "abilities": "Magimimesi (2 LA), Voce Ferale"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "1 livello",
+          "abilities": "Breccia"
+        },
+        {
+          "name": "Viandante",
+          "levels": "1 livello",
+          "abilities": "Compagno Fedele"
+        }
+      ],
+      "equipment": "Ascia, abito da viaggio, scudo runico, 70 zenit.",
+      "imageBase": "immagini/incantabelve"
+    },
+    {
+      "id": "mx1xnbnn5e57cqf",
+      "name": "INVENTORE NOMADE",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d10",
+        "Vigore": "d8",
+        "Volontà": "d6"
+      },
+      "classes": [
+        {
+          "name": "Artefice",
+          "levels": "3 livelli",
+          "abilities": "Pioggia di Pozioni, Tecnologie (Infusioni Base), Visionario"
+        },
+        {
+          "name": "Pilota",
+          "levels": "2 livelli",
+          "abilities": "Veicolo Personale (2 LA: Esoscheletro, Fucile ×2, Puntamento"
+        }
+      ],
+      "equipment": "Avanzato, Scudo) Veste del saggio, 370 zenit.",
+      "imageBase": "immagini/inventore-nomade"
+    },
+    {
+      "id": "mx1v0jumtwzhkpk",
+      "name": "LADRO",
+      "stats": {
+        "Destrezza": "d10",
+        "Intuito": "d8",
+        "Vigore": "d6",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Canaglia",
+          "levels": "3 livelli",
+          "abilities": "Alta Velocità, Rubaspirito (2 LA)"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "2 livelli",
+          "abilities": "Spezzaossa (2 LA)"
+        }
+      ],
+      "equipment": "Pugnale d’acciaio (×2), abito da viaggio, 170 zenit.",
+      "imageBase": "immagini/ladro"
+    },
+    {
+      "id": "mx1v0shns91yprm",
+      "name": "MAGIDUELLANTE",
+      "stats": {
+        "Destrezza": "d10",
+        "Intuito": "d8",
+        "Vigore": "d6",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Elementalista",
+          "levels": "2 livelli",
+          "abilities": "Magia Elementale (2 LA: Arma Elementale, Velo Elementale)"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "2 livelli",
+          "abilities": "Contrattacco, Tempesta di Lame"
+        },
+        {
+          "name": "Spiritista",
+          "levels": "1 livello",
+          "abilities": "Magia Spirituale (Aura)"
+        }
+      ],
+      "equipment": "Stocco, camicia di seta, scudo runico, 120 zenit.",
+      "imageBase": "immagini/magiduellante"
+    },
+    {
+      "id": "mx1x3oyedd5uz9g",
+      "name": "MAGITECNICO",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d10",
+        "Vigore": "d6",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Artefice",
+          "levels": "3 livelli",
+          "abilities": "Tecnologie (3 LA: Magitech Base, Avanzata e Superiore;"
+        }
+      ],
+      "equipment": "incantesimi delle magisfere: Guarigione, Vampata, Velo Elementale) Sapiente (2 livelli): Valutazione Rapida (2 LA) Pugnale d’acciaio, veste del saggio, scudo di bronzo, 120 zenit.",
+      "imageBase": "immagini/magitecnico"
+    },
+    {
+      "id": "mx1xocdqnonfwel",
+      "name": "MAGO DELLA RETE",
+      "stats": {
+        "Destrezza": "d6",
+        "Intuito": "d10",
+        "Vigore": "d8",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Elementalista",
+          "levels": "1 livello",
+          "abilities": "Magia Elementale (Iceberg)"
+        },
+        {
+          "name": "Esper",
+          "levels": "3 livelli",
+          "abilities": "Doni Psichici (Fotocinesi), Focus Cognitivo, Navigatore"
+        },
+        {
+          "name": "Sapiente",
+          "levels": "1 livello",
+          "abilities": "Intuizione Fulminea"
+        }
+      ],
+      "equipment": "Guanto sabotatore (arma personalizzata,【DES + INT】, arcana, distanza, difesa incrementata, elementale (fulmine), precisa), veste del saggio, 70 zenit.",
+      "imageBase": "immagini/mago-della-rete"
+    },
+    {
+      "id": "mx1xcorofe8cq2t",
+      "name": "METALLARO",
+      "stats": {
+        "Destrezza": "d6",
+        "Intuito": "d8",
+        "Vigore": "d10",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Cantore",
+          "levels": "3 livelli",
+          "abilities": "Magicanto (2 LA: Tuono, tono frenetico e minaccioso), Vibrato"
+        },
+        {
+          "name": "Furia",
+          "levels": "1 livello",
+          "abilities": "Provocazione"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "1 livello",
+          "abilities": "Breccia"
+        }
+      ],
+      "equipment": "Ascia da guerra, corazza runica, 120 zenit.",
+      "imageBase": "immagini/metallaro"
+    },
+    {
+      "id": "mx1xge50hs4652p",
+      "name": "MONACO FLAUTISTA",
+      "stats": {
+        "Destrezza": "d6",
+        "Intuito": "d8",
+        "Vigore": "d8",
+        "Volontà": "d10"
+      },
+      "classes": [
+        {
+          "name": "Invocatore",
+          "levels": "3 livelli",
+          "abilities": "Espansione della Sorgente (2 LA), Invocazione"
+        },
+        {
+          "name": "Spiritista",
+          "levels": "2 livelli",
+          "abilities": "Magia Spirituale (Purificazione), Spiritismo Rituale"
+        }
+      ],
+      "equipment": "Bastone (descritto come un flauto magico!), veste del saggio, 270 zenit.",
+      "imageBase": "immagini/monaco-flautista"
+    },
+    {
+      "id": "mx1x40pgv0gzzna",
+      "name": "NINJA",
+      "stats": {
+        "Destrezza": "d10",
+        "Intuito": "d8",
+        "Vigore": "d6",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Canaglia",
+          "levels": "3 livelli",
+          "abilities": "Colpo Basso, Schivata (2 LA)"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "1 livello",
+          "abilities": "Contrattacco"
+        },
+        {
+          "name": "Spiritista",
+          "levels": "1 livello",
+          "abilities": "Magia Spirituale (Torpore)"
+        }
+      ],
+      "equipment": "Pugnale d’acciaio, shuriken, tunica da lotta, 120 zenit.",
+      "imageBase": "immagini/ninja"
+    },
+    {
+      "id": "mx1xh3givpaa8pl",
+      "name": "PICCOLO MERCANTE",
+      "stats": {
+        "Destrezza": "d6",
+        "Intuito": "d10",
+        "Vigore": "d8",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Mercante",
+          "levels": "2 livelli",
+          "abilities": "Arte del Commercio, Il Vero Tesoro"
+        },
+        {
+          "name": "Viandante",
+          "levels": "3 livelli",
+          "abilities": "Compagno Fedele (3 LA; una massiccia e affettuosa creatura"
+        }
+      ],
+      "equipment": "che può attingere ai Punti Commercio del PG per ridurre a zero i danni subiti da una creatura o infliggere danni elementali ai nemici) Tomo (descritto come un abaco!), camicia di seta, 370 zenit.",
+      "imageBase": "immagini/piccolo-mercante"
+    },
+    {
+      "id": "mx1x4dvg8annzfj",
+      "name": "PIRATA",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d6",
+        "Vigore": "d10",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Elementalista",
+          "levels": "1 livello",
+          "abilities": "Magia Elementale (Saetta)"
+        },
+        {
+          "name": "Furia",
+          "levels": "2 livelli",
+          "abilities": "Adrenalina, Provocazione"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "2 livelli",
+          "abilities": "Breccia (2 LA)"
+        }
+      ],
+      "equipment": "Ascia, camicia di seta, scudo runico, 70 zenit.",
+      "imageBase": "immagini/pirata"
+    },
+    {
+      "id": "mx1x69ssb7lujl0",
+      "name": "PISTOLERO",
+      "stats": {
+        "Destrezza": "d10",
+        "Intuito": "d8",
+        "Vigore": "d8",
+        "Volontà": "d6"
+      },
+      "classes": [
+        {
+          "name": "Artefice",
+          "levels": "2 livelli",
+          "abilities": "Tecnologie (2 LA: Infusione Base e Avanzata)"
+        },
+        {
+          "name": "Tiratore",
+          "levels": "3 livelli",
+          "abilities": "Fuoco Incrociato, Maestria con Armi a Distanza, Raffica"
+        }
+      ],
+      "equipment": "Pistola, abito da viaggio, scudo runico, 70 zenit.",
+      "imageBase": "immagini/pistolero"
+    },
+    {
+      "id": "mx1x6o236ugl6wl",
+      "name": "PUGILE",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d6",
+        "Vigore": "d10",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Furia",
+          "levels": "3 livelli",
+          "abilities": "Frenesia, Sopportazione (2 LA)"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "2 livelli",
+          "abilities": "Contrattacco, Spezzaossa"
+        }
+      ],
+      "equipment": "Tirapugni di ferro (×2), tunica da lotta, 120 zenit.",
+      "imageBase": "immagini/pugile"
+    },
+    {
+      "id": "mx1x73eezkcm20k",
+      "name": "RANGER",
+      "stats": {
+        "Destrezza": "d10",
+        "Intuito": "d8",
+        "Vigore": "d8",
+        "Volontà": "d6"
+      },
+      "classes": [
+        {
+          "name": "Tiratore",
+          "levels": "3 livelli",
+          "abilities": "Colpo di Avvertimento (2 LA), Maestria con Armi a Distanza"
+        },
+        {
+          "name": "Viandante",
+          "levels": "2 livelli",
+          "abilities": "Giramondo, Intraprendente"
+        }
+      ],
+      "equipment": "Pugnale d’acciaio, arco corto, camicia di seta, 120 zenit.",
+      "imageBase": "immagini/ranger"
+    },
+    {
+      "id": "mx1xi0zf2yjdqsr",
+      "name": "RICERCATORE DI FRONTIERA",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d10",
+        "Vigore": "d6",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Mercante",
+          "levels": "2 livelli",
+          "abilities": "Arte del Commercio, Ne ho Sentito Parlare!"
+        },
+        {
+          "name": "Sapiente",
+          "levels": "1 livello",
+          "abilities": "Valutazione Rapida"
+        },
+        {
+          "name": "Tiratore",
+          "levels": "2 livelli",
+          "abilities": "Colpo di Avvertimento, Fuoco Incrociato"
+        }
+      ],
+      "equipment": "Coppia di pistole tascabili (arma personalizzata, (DES + INT), da fuoco, distanza, precisa, rapida), abito da viaggio, 170 zenit.",
+      "imageBase": "immagini/ricercatore-di-frontiera"
+    },
+    {
+      "id": "mx1x7hg84xyqf8t",
+      "name": "SAGGIO",
+      "stats": {
+        "Destrezza": "d6",
+        "Intuito": "d10",
+        "Vigore": "d6",
+        "Volontà": "d10"
+      },
+      "classes": [
+        {
+          "name": "Elementalista",
+          "levels": "3 livelli",
+          "abilities": "Magia Elementale (3 LA: Fulgur, Glacies, Ignis)"
+        },
+        {
+          "name": "Sapiente",
+          "levels": "2 livelli",
+          "abilities": "Concentrazione, Intuizione Fulminea"
+        }
+      ],
+      "equipment": "Tomo, veste del saggio, 270 zenit.",
+      "imageBase": "immagini/saggio"
+    },
+    {
+      "id": "mx1x7vzu6gt3nvf",
+      "name": "SAMURAI",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d8",
+        "Vigore": "d8",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Guardiano",
+          "levels": "2 livelli",
+          "abilities": "Maestria Difensiva (2 LA)"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "2 livelli",
+          "abilities": "Contrattacco, Maestria con Armi da Mischia"
+        },
+        {
+          "name": "Spiritista",
+          "levels": "1 livello",
+          "abilities": "Magia Spirituale (Arma Spirituale)"
+        }
+      ],
+      "equipment": "Katana, corazza runica, 120 zenit.",
+      "imageBase": "immagini/samurai"
+    },
+    {
+      "id": "mx1x8eb9qd0wdrr",
+      "name": "SCOMMETTITORE",
+      "stats": {
+        "Destrezza": "d10",
+        "Intuito": "d8",
+        "Vigore": "d6",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Canaglia",
+          "levels": "2 livelli",
+          "abilities": "Alta Velocità, Schivata"
+        },
+        {
+          "name": "Entropista",
+          "levels": "2 livelli",
+          "abilities": "Magia Entropica (Scommessa), Settebello"
+        },
+        {
+          "name": "Mastro d’Armi",
+          "levels": "1 livello",
+          "abilities": "Maestria con Armi da Mischia"
+        }
+      ],
+      "equipment": "Stocco, shuriken (descritti come carte da gioco!), camicia di seta, 120 zenit.",
+      "imageBase": "immagini/scommettitore"
+    },
+    {
+      "id": "mx1xd49uado8gye",
+      "name": "SERGENTE",
+      "stats": {
+        "Destrezza": "d6",
+        "Intuito": "d8",
+        "Vigore": "d10",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Comandante",
+          "levels": "2 livelli",
+          "abilities": "Cavallo in Carica, Stratagemma della Regina"
+        },
+        {
+          "name": "Furia",
+          "levels": "1 livello",
+          "abilities": "Spirito Indomabile"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "2 livelli",
+          "abilities": "Spezzaossa, Tempesta di Lame"
+        }
+      ],
+      "equipment": "Ascia, brigantina, scudo di bronzo, 70 zenit.",
+      "imageBase": "immagini/sergente"
+    },
+    {
+      "id": "mx1x8wl57p2btaw",
+      "name": "SOLDATO",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d6",
+        "Vigore": "d10",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Guardiano",
+          "levels": "2 livelli",
+          "abilities": "Guardia del Corpo, Protezione"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "3 livelli",
+          "abilities": "Breccia, Spezzaossa (2 LA)"
+        }
+      ],
+      "equipment": "Spada di bronzo, brigantina, scudo runico, 70 zenit.",
+      "imageBase": "immagini/soldato"
+    },
+    {
+      "id": "mx1xox77h8683pj",
+      "name": "SPADACCINO DEL FLUSSO",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d6",
+        "Vigore": "d8",
+        "Volontà": "d10"
+      },
+      "classes": [
+        {
+          "name": "Esper",
+          "levels": "3 livelli",
+          "abilities": "Doni Psichici (Trasferimento Energetico), Focus Cognitivo, Psicocinesi"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "2 livelli",
+          "abilities": "Contrattacco, Spezzaossa"
+        }
+      ],
+      "equipment": "Lame gemelle dell’Id (arma personalizzata,【DES + VIG】, spada, mischia, elementale (ombra), rapida), abito da viaggio, 120 zenit.",
+      "imageBase": "immagini/spadaccino-del-flusso"
+    },
+    {
+      "id": "mx1xdkt3x0maxmb",
+      "name": "STRATEGA",
+      "stats": {
+        "Destrezza": "d6",
+        "Intuito": "d10",
+        "Vigore": "d8",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Comandante",
+          "levels": "3 livelli",
+          "abilities": "Castello del Re, Editto dell’Alfiere, Torre d’Assedio"
+        },
+        {
+          "name": "Sapiente",
+          "levels": "2 livelli",
+          "abilities": "Intuizione Fulminea, Sapere È Potere"
+        }
+      ],
+      "equipment": "Pistola, abito da viaggio, scudo di bronzo, 120 zenit.",
+      "imageBase": "immagini/stratega"
+    },
+    {
+      "id": "mx1xe0z32c30g68",
+      "name": "STREGA DANZANTE",
+      "stats": {
+        "Destrezza": "d6",
+        "Intuito": "d8",
+        "Vigore": "d8",
+        "Volontà": "d10"
+      },
+      "classes": [
+        {
+          "name": "Danzatore",
+          "levels": "3 livelli",
+          "abilities": "Danza (2 LA: Grifone, Yeti), Danza Guerriera"
+        },
+        {
+          "name": "Elementalista",
+          "levels": "1 livello",
+          "abilities": "Artiglieria Magica"
+        },
+        {
+          "name": "Entropista",
+          "levels": "1 livello",
+          "abilities": "Magia Entropica (Furto Vitale)"
+        }
+      ],
+      "equipment": "Tomo, veste del saggio, 270 zenit.",
+      "imageBase": "immagini/strega-danzante"
+    },
+    {
+      "id": "mx1xipw67s3shmv",
+      "name": "STREGA DEL CREPUSCOLO",
+      "stats": {
+        "Destrezza": "d6",
+        "Intuito": "d10",
+        "Vigore": "d6",
+        "Volontà": "d10"
+      },
+      "classes": [
+        {
+          "name": "Entropista",
+          "levels": "2 livelli",
+          "abilities": "Magia Entropica (2 LA: Antimagia, Riflesso)"
+        },
+        {
+          "name": "Floralista",
+          "levels": "3 livelli",
+          "abilities": "Cloromanzia (Peonia Stellare), Flordominio, Giardinaggio"
+        }
+      ],
+      "equipment": "Combattivo Tomo, veste del saggio, 270 zenit.",
+      "imageBase": "immagini/strega-del-crepuscolo"
+    },
+    {
+      "id": "mx1xpfg3lg9wdp5",
+      "name": "STREGHETTA ARTIGLIERA",
+      "stats": {
+        "Destrezza": "d6",
+        "Intuito": "d8",
+        "Vigore": "d8",
+        "Volontà": "d10"
+      },
+      "classes": [
+        {
+          "name": "Elementalista",
+          "levels": "3 livelli",
+          "abilities": "Cataclisma, Magia Elementale (2 LA: Glacies, Ignis)"
+        },
+        {
+          "name": "Pilota",
+          "levels": "2 livelli",
+          "abilities": "Tecnologia di Compressione, Veicolo Personale (Esoscheletro,"
+        }
+      ],
+      "equipment": "Aereo, Magistatico, Puntamento Avanzato) Bastone (scettro con mirino!), veste del saggio, 270 zenit.",
+      "imageBase": "immagini/streghetta-artigliera"
+    },
+    {
+      "id": "mx1x995s36sseuf",
+      "name": "STREGONE ROSSO",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d10",
+        "Vigore": "d8",
+        "Volontà": "d6"
+      },
+      "classes": [
+        {
+          "name": "Elementalista",
+          "levels": "3 livelli",
+          "abilities": "Incantalame (2 LA), Magia Elementale (Iceberg)"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "1 livello",
+          "abilities": "Maestria con Armi da Mischia"
+        },
+        {
+          "name": "Spiritista",
+          "levels": "1 livello",
+          "abilities": "Magia Spirituale (Guarigione)"
+        }
+      ],
+      "equipment": "Stocco, tunica da lotta, scudo runico, 70 zenit.",
+      "imageBase": "immagini/stregone-rosso"
+    },
+    {
+      "id": "mx1xq2qw852l1w1",
+      "name": "TECNOERRANTE",
+      "stats": {
+        "Destrezza": "d6",
+        "Intuito": "d10",
+        "Vigore": "d6",
+        "Volontà": "d10"
+      },
+      "classes": [
+        {
+          "name": "Artefice",
+          "levels": "1 livello",
+          "abilities": "Pioggia di Pozioni"
+        },
+        {
+          "name": "Esper",
+          "levels": "1 livello",
+          "abilities": "Doni Psichici (Presenza Rassicurante)"
+        },
+        {
+          "name": "Viandante",
+          "levels": "3 livelli",
+          "abilities": "Compagno Fedele (3 LA: un massiccio costrutto dotato di PV"
+        }
+      ],
+      "equipment": "elevati, capace di proteggere il Viandante dai pericoli e contrattaccare) Tomo (un antico manuale di istruzioni!), veste del saggio, 270 zenit.",
+      "imageBase": "immagini/tecnoerrante"
+    },
+    {
+      "id": "mx1xj8euy5y4vd6",
+      "name": "TIMIDA SPEZIALE",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d10",
+        "Vigore": "d8",
+        "Volontà": "d6"
+      },
+      "classes": [
+        {
+          "name": "Artefice",
+          "levels": "4 livelli",
+          "abilities": "Pioggia di Pozioni (2 LA), Visionario (2 LA)"
+        },
+        {
+          "name": "Mercante",
+          "levels": "1 livello",
+          "abilities": "Data di Scadenza"
+        }
+      ],
+      "equipment": "Tomo, veste del saggio, 270 zenit.",
+      "imageBase": "immagini/timida-speziale"
+    },
+    {
+      "id": "mx1x9rk10jrh1t2",
+      "name": "VALCHIRIA",
+      "stats": {
+        "Destrezza": "d8",
+        "Intuito": "d6",
+        "Vigore": "d10",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Elementalista",
+          "levels": "2 livelli",
+          "abilities": "Magia Elementale (2 LA: Colpo in Picchiata, Vortice)"
+        },
+        {
+          "name": "Guardiano",
+          "levels": "1 livello",
+          "abilities": "Fortezza"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "2 livelli",
+          "abilities": "Maestria con Armi da Mischia, Tempesta di Lame"
+        }
+      ],
+      "equipment": "Lancia leggera, brigantina, scudo runico, 70 zenit.",
+      "imageBase": "immagini/valchiria"
+    },
+    {
+      "id": "mx1xqd3yigyvkyp",
+      "name": "VENDICATORE PSICHICO",
+      "stats": {
+        "Destrezza": "d6",
+        "Intuito": "d8",
+        "Vigore": "d10",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Esper",
+          "levels": "2 livelli",
+          "abilities": "Doni Psichici (2 LA: Chiaroveggenza, Contraccolpo Psichico)"
+        },
+        {
+          "name": "Guardiano",
+          "levels": "1 livello",
+          "abilities": "Protezione"
+        },
+        {
+          "name": "Lama Oscura",
+          "levels": "2 livelli",
+          "abilities": "Cuore di Tenebra, Fendente Oscuro"
+        }
+      ],
+      "equipment": "Ascia da guerra, corazza runica, 70 zenit.",
+      "imageBase": "immagini/vendicatore-psichico"
+    },
+    {
+      "id": "mx1xjmy9hqdrq70",
+      "name": "VETERANO SORRIDENTE",
+      "stats": {
+        "Destrezza": "d6",
+        "Intuito": "d8",
+        "Vigore": "d10",
+        "Volontà": "d8"
+      },
+      "classes": [
+        {
+          "name": "Gourmet",
+          "levels": "3 livelli",
+          "abilities": "Cucina, Cuoco Viaggiatore, Forchetta e Coltello"
+        },
+        {
+          "name": "Guardiano",
+          "levels": "1 livello",
+          "abilities": "Protezione"
+        },
+        {
+          "name": "Maestro d’Armi",
+          "levels": "1 livello",
+          "abilities": "Tempesta di Lame"
+        }
+      ],
+      "equipment": "Ascia da guerra, corazza runica, 70 zenit.",
+      "imageBase": "immagini/veterano-sorridente"
+    }
+  ]
+}

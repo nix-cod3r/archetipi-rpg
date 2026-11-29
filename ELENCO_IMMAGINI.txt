@@ -1,0 +1,50 @@
+ACROBATA -> acrobata.png / .jpg / .jpeg
+ACROBATA ELEMENTALE -> acrobata-elementale.png / .jpg / .jpeg
+ALCHIMISTA -> alchimista.png / .jpg / .jpeg
+ARTISTA VIAGGIATORE -> artista-viaggiatore.png / .jpg / .jpeg
+CACCIATORE CHIMERICO -> cacciatore-chimerico.png / .jpg / .jpeg
+CANTASTORIE -> cantastorie.png / .jpg / .jpeg
+CAVALIERE DELL’ASFALTO -> cavaliere-dellasfalto.png / .jpg / .jpeg
+CAVALIERE NERO -> cavaliere-nero.png / .jpg / .jpeg
+CUSTODE DELL’ALBERO SACRO -> custode-dellalbero-sacro.png / .jpg / .jpeg
+CYBERVAMPIRO -> cybervampiro.png / .jpg / .jpeg
+DUELLANTE -> duellante.png / .jpg / .jpeg
+DUELLANTE DEL LOTO -> duellante-del-loto.png / .jpg / .jpeg
+ESORCISTA -> esorcista.png / .jpg / .jpeg
+ESPERIMENTO -> esperimento.png / .jpg / .jpeg
+EVOCATORE -> evocatore.png / .jpg / .jpeg
+FORGIARUNE -> forgiarune.png / .jpg / .jpeg
+FURFANTE COMBINAGUAI -> furfante-combinaguai.png / .jpg / .jpeg
+GUARITORE -> guaritore.png / .jpg / .jpeg
+IDOL -> idol.png / .jpg / .jpeg
+INCANTABELVE -> incantabelve.png / .jpg / .jpeg
+INVENTORE NOMADE -> inventore-nomade.png / .jpg / .jpeg
+LADRO -> ladro.png / .jpg / .jpeg
+MAGIDUELLANTE -> magiduellante.png / .jpg / .jpeg
+MAGITECNICO -> magitecnico.png / .jpg / .jpeg
+MAGO DELLA RETE -> mago-della-rete.png / .jpg / .jpeg
+METALLARO -> metallaro.png / .jpg / .jpeg
+MONACO FLAUTISTA -> monaco-flautista.png / .jpg / .jpeg
+NINJA -> ninja.png / .jpg / .jpeg
+PICCOLO MERCANTE -> piccolo-mercante.png / .jpg / .jpeg
+PIRATA -> pirata.png / .jpg / .jpeg
+PISTOLERO -> pistolero.png / .jpg / .jpeg
+PUGILE -> pugile.png / .jpg / .jpeg
+RANGER -> ranger.png / .jpg / .jpeg
+RICERCATORE DI FRONTIERA -> ricercatore-di-frontiera.png / .jpg / .jpeg
+SAGGIO -> saggio.png / .jpg / .jpeg
+SAMURAI -> samurai.png / .jpg / .jpeg
+SCOMMETTITORE -> scommettitore.png / .jpg / .jpeg
+SERGENTE -> sergente.png / .jpg / .jpeg
+SOLDATO -> soldato.png / .jpg / .jpeg
+SPADACCINO DEL FLUSSO -> spadaccino-del-flusso.png / .jpg / .jpeg
+STRATEGA -> stratega.png / .jpg / .jpeg
+STREGA DANZANTE -> strega-danzante.png / .jpg / .jpeg
+STREGA DEL CREPUSCOLO -> strega-del-crepuscolo.png / .jpg / .jpeg
+STREGHETTA ARTIGLIERA -> streghetta-artigliera.png / .jpg / .jpeg
+STREGONE ROSSO -> stregone-rosso.png / .jpg / .jpeg
+TECNOERRANTE -> tecnoerrante.png / .jpg / .jpeg
+TIMIDA SPEZIALE -> timida-speziale.png / .jpg / .jpeg
+VALCHIRIA -> valchiria.png / .jpg / .jpeg
+VENDICATORE PSICHICO -> vendicatore-psichico.png / .jpg / .jpeg
+VETERANO SORRIDENTE -> veterano-sorridente.png / .jpg / .jpeg
